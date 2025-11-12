@@ -4,6 +4,11 @@ A minimal, elegant **split landing page** built with **HTML**, **CSS** and **Jav
 This project demonstrates a modern split-screen layout where each side expands on hover — great for showcasing two distinct calls-to-action.
 
 ---
+## 🔭 Live demo
+**Live demo :**  
+`https://unpredictable-arcane.github.io/Simple-Split-landing-Page/`
+
+---
 
 
 ## ✨ Preview
